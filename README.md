@@ -1,0 +1,2 @@
+# bulgar_banroom_config_example
+bulgar_banroom_config_example
