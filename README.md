@@ -1,4 +1,4 @@
-<img width="301" height="533" alt="banroom_example" src="https://github.com/user-attachments/assets/0c28dc92-08e2-4c17-83fe-eca0fb6767da" />
+<img width="1672" height="941" alt="l" src="https://github.com/user-attachments/assets/42d3e6a3-679d-4c7a-80ca-319f87f680b7" />
 
 -- This is just an example of the config for the BulgaR txAdmin Banroom RedM script
 
